@@ -495,10 +495,11 @@ img {
 }
 
 .phone-frame {
-  width: 264px;
+  width: 268px;
+  aspect-ratio: 9 / 19.5;
   background: #080b12;
   border: 6px solid #1e293b;
-  border-radius: 30px;
+  border-radius: 32px;
   overflow: hidden;
   box-shadow: 0 22px 50px rgba(0, 0, 0, 0.55);
   display: flex;
@@ -506,10 +507,13 @@ img {
   justify-content: center;
 }
 
+.phone-frame-light {
+  background: #f8fafc;
+}
+
 .phone-frame img {
   width: 100%;
-  height: auto;
-  max-height: 540px;
+  height: 100%;
   object-fit: contain;
   cursor: zoom-in;
   transition: transform 0.2s ease;
