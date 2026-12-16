@@ -1,176 +1,112 @@
 const i18n = {
   en: {
     "nav.projects": "Projects",
-    "nav.experience": "Experience",
-    "nav.skills": "Skills",
     "nav.contact": "Contact",
     "nav.cv": "View CV",
     "hero.badge": "Computer Engineering Student · İzmir, Turkey",
     "hero.greeting": "Hi, I'm",
     "hero.subtitle":
-      "I design and build reliable end-to-end software products — from real-time backend APIs and scalable database architectures to cross-platform client applications.",
+      "Here you can explore the applications I am independently building, browse real screenshots from inside each app, and reach out to me.",
     "hero.ctaProjects": "Explore Projects",
-    "hero.ctaCv": "Download CV (PDF)",
-    "hero.metric1": "Independent Full-Stack Products",
-    "hero.metric2": "Computer Engineering GPA",
-    "hero.metric3": "Mobile Developer Intern (2026)",
-    "projects.eyebrow": "Featured Work",
-    "projects.title": "Independent Software Projects",
+    "hero.ctaContact": "Contact Me",
+    "hero.ctaCv": "CV (PDF)",
+    "projects.eyebrow": "Projects",
+    "projects.title": "My Applications",
     "projects.desc":
-      "Real screenshots, system architectures, and engineering highlights from the products I am independently building. Click any screenshot to inspect it full-size.",
-    "projects.archLabel": "System Architecture",
+      "Browse real screens and core features of each application. Click any screenshot to view it full-size.",
     "eduduel.tag": "Independent Project",
     "eduduel.date": "12/2025 – Present",
-    "eduduel.tagline": "Real-Time Quiz & Competition Platform",
+    "eduduel.tagline": "Real-Time Knowledge Duel & Gamified Learning App",
     "eduduel.summary":
-      "A competitive educational platform where students match on shared curriculum topics for live 1v1 knowledge duels, climb weekly leagues, complete daily quests, join clan wars, and review post-match performance analytics.",
-    "eduduel.f1Title": "Real-Time Server-Authoritative Backend:",
+      "EduDuel is a competitive learning application where students choose their own subjects and topics, match against opponents with shared study areas, and turn exam and course preparation into a motivating, measurable experience.",
+    "eduduel.f1Title": "Live 1v1 Knowledge Duels:",
     "eduduel.f1Desc":
-      "ASP.NET Core REST API with JWT authentication and SignalR hubs powering live 1v1 duels, clan wars, and social events.",
-    "eduduel.f2Title": "PostgreSQL + Redis Data Layer:",
+      "Real-time timed quiz matches based on shared curriculum topics, with instant scoring and jokers.",
+    "eduduel.f2Title": "7 Solo Mini Games:",
     "eduduel.f2Desc":
-      "Relational schemas for curriculum topics, trophies, weekly leagues, quests, and clans, paired with Redis for low-latency matchmaking and active match state.",
-    "eduduel.f3Title": "Gamified Learning & Analytics:",
+      "Practice alone through Hangman, Word Guess, Card Matching, Educational Sudoku, Word Hunt, True/False Sprint, and Crosswords.",
+    "eduduel.f3Title": "EduPass, Leagues & Clans:",
     "eduduel.f3Desc":
-      "Topic-based matchmaking, solo mini-games, daily quests, badges, in-game market, and post-match accuracy & speed analytics.",
-    "eduduel.f4Title": "Web Admin Panel:",
+      "Seasonal reward track (EduPass), weekly competitive leagues, topic-based trophies, daily quests, friends, and clan wars.",
+    "eduduel.f4Title": "Performance Analytics:",
     "eduduel.f4Desc":
-      "Role-restricted web dashboard in Flutter for managing curriculum question pools, user reports, and content moderation.",
-    "eduduel.adminBadge": "Flutter Web Admin Panel",
-    "eduduel.adminDesc":
-      "Operational overview for managing 16,000+ curriculum questions, mini-game content, and user reports.",
+      "Detailed statistics tracking win rate, answer accuracy, average response speed, strongest topics, and areas to review.",
     "dy.tag": "Independent Project",
     "dy.date": "10/2026 – Present",
-    "dy.tagline": "Event Attendance & Management App",
+    "dy.tagline": "Event & Community Attendance Management App",
     "dy.summary":
-      "A cross-platform event and community attendance tracking application built for organizations and event organizers — combining QR check-in/check-out, role-based access control, customizable forms, on-device paper OCR, and offline-first sync.",
-    "dy.f1Title": "Role-Based Access & Cloud Security:",
+      "Dijital Yoklama is an event and community attendance application designed for clubs, organizations, and event organizers — making it simple to manage participant lists, take entry/exit attendance, collect event forms, and export clean reports.",
+    "dy.f1Title": "Communities & Roles:",
     "dy.f1Desc":
-      "Firebase Authentication with granular community and event permissions (founders, admins, attendance takers, participants) enforced by custom Firestore Security Rules.",
-    "dy.f2Title": "QR Check-In & Customizable Forms:",
+      "Organize events under communities with clear roles for founders, admins, attendance takers, and participants.",
+    "dy.f2Title": "QR Check-In & Paper Sheet Scanning:",
     "dy.f2Desc":
-      "Personal and event QR codes for entry/exit tracking, detailed audit logs with correction reasons, and customizable participant forms.",
-    "dy.f3Title": "Privacy-First On-Device OCR & Offline Sync:",
+      "Take attendance via personal or event QR codes, manual status marking, or privacy-first on-device paper sign-in sheet scanning.",
+    "dy.f3Title": "Customizable Event Forms:",
     "dy.f3Desc":
-      "On-device paper sign-in sheet OCR with staff verification (photos never leave the device) plus an encrypted local cache and WorkManager background sync queue.",
-    "dy.f4Title": "10-Language Localization & Reporting:",
+      "Create event forms with short/long answers, multiple choice, checkboxes, and dropdowns to gather participant feedback.",
+    "dy.f4Title": "Offline Support, Analytics & 10 Languages:",
     "dy.f4Desc":
-      "Full 10-language UI localization, attendance analytics, and multi-format participant list import and report export workflows with automatic column mapping.",
-    "exp.eyebrow": "Background",
-    "exp.title": "Experience & Education",
-    "exp.workBadge": "Internship",
-    "exp.workDate": "06/2026 – 08/2026 · İzmir",
-    "exp.workRole": "Mobile Developer Intern",
-    "exp.w1":
-      "Developed cross-platform mobile features using Flutter, focusing on clean state management, responsive UI/UX flows, and real-time client-server communication.",
-    "exp.w2":
-      "Collaborated with senior developers and mentors on architectural decisions, code quality, debugging, and iterative sprint-style feature delivery.",
-    "exp.w3":
-      "Translated product requirements into structured, maintainable user workflows and presented technical progress to stakeholders.",
-    "exp.eduBadge": "University",
-    "exp.eduDate": "Expected Graduation: June 2027",
-    "exp.eduDegree": "B.Sc. in Computer Engineering",
-    "exp.eduOrg": "İzmir Bakırçay University",
-    "exp.gpaLabel": "GPA",
-    "exp.eduNote":
-      "Strong foundation in object-oriented programming, data structures, algorithms, database management systems, and software architecture.",
-    "skills.eyebrow": "Toolkit",
-    "skills.title": "Technical Skills",
-    "skills.cat1": "Programming Languages",
-    "skills.cat2": "Backend & Databases",
-    "skills.cat3": "Frontend & Cross-Platform",
-    "skills.cat4": "Tools & Environments",
-    "contact.eyebrow": "Get In Touch",
-    "contact.title": "Let's Connect",
+      "Works reliably even with weak internet, tracks attendance statistics and history, exports reports, and supports 10 languages.",
+    "contact.eyebrow": "Contact",
+    "contact.title": "Get In Touch",
     "contact.desc":
-      "Open to software engineering internships, part-time developer roles, and interesting engineering collaborations.",
+      "Feel free to reach out for software internships, collaborations, or questions about my projects.",
     "footer.location": "İzmir, Turkey",
   },
   tr: {
     "nav.projects": "Projeler",
-    "nav.experience": "Deneyim",
-    "nav.skills": "Yetkinlikler",
     "nav.contact": "İletişim",
     "nav.cv": "CV Görüntüle",
     "hero.badge": "Bilgisayar Mühendisliği Öğrencisi · İzmir, Türkiye",
     "hero.greeting": "Merhaba, ben",
     "hero.subtitle":
-      "Gerçek zamanlı backend API'lerinden ölçeklenebilir veri tabanı mimarilerine ve çapraz platform istemci uygulamalarına kadar güvenilir uçtan uca yazılım ürünleri geliştiriyorum.",
+      "Burada bağımsız olarak geliştirdiğim uygulamaları inceleyebilir, uygulama içi gerçek ekran görüntülerine göz atabilir ve benimle iletişime geçebilirsiniz.",
     "hero.ctaProjects": "Projeleri İncele",
-    "hero.ctaCv": "CV İndir (PDF)",
-    "hero.metric1": "Bağımsız Tam Yığın Ürün",
-    "hero.metric2": "Bilgisayar Mühendisliği GANO",
-    "hero.metric3": "Mobile Developer Stajyeri (2026)",
-    "projects.eyebrow": "Öne Çıkan Çalışmalar",
-    "projects.title": "Bağımsız Yazılım Projelerim",
+    "hero.ctaContact": "İletişime Geç",
+    "hero.ctaCv": "CV (PDF)",
+    "projects.eyebrow": "Projeler",
+    "projects.title": "Uygulamalarım",
     "projects.desc":
-      "Bağımsız olarak geliştirdiğim ürünlerden gerçek uygulama ekran görüntüleri, sistem mimarileri ve teknik öne çıkanlar. Büyütmek için herhangi bir görsele tıklayabilirsiniz.",
-    "projects.archLabel": "Sistem Mimarisi",
+      "Her uygulamanın gerçek ekran görüntülerini ve öne çıkan özelliklerini inceleyebilirsiniz. Büyütmek için herhangi bir görsele tıklayın.",
     "eduduel.tag": "Bağımsız Proje",
     "eduduel.date": "12/2025 – Devam Ediyor",
-    "eduduel.tagline": "Gerçek Zamanlı Bilgi Yarışması Platformu",
+    "eduduel.tagline": "Gerçek Zamanlı Bilgi Yarışması ve Oyunlaştırılmış Öğrenme Uygulaması",
     "eduduel.summary":
-      "Öğrencilerin ortak müfredat konularında canlı 1'e 1 bilgi düellolarına katıldığı, haftalık liglerde yükseldiği, günlük görevler ve klan savaşlarıyla rekabet ettiği ve maç sonu analizlerini incelediği eğitim platformu.",
-    "eduduel.f1Title": "Gerçek Zamanlı Sunucu Otoriteli Backend:",
+      "EduDuel; öğrencilerin kendi ders ve konularını seçerek ortak konularda rakiplerle canlı bilgi düellosu yaptığı, ders ve sınav tekrarını motive edici ve ölçülebilir bir deneyime dönüştüren eğitim uygulamasıdır.",
+    "eduduel.f1Title": "Canlı 1'e 1 Bilgi Düelloları:",
     "eduduel.f1Desc":
-      "JWT kimlik doğrulaması ve canlı 1'e 1 düellolar, klan savaşları ile sosyal olayları besleyen SignalR hub'larına sahip ASP.NET Core REST API.",
-    "eduduel.f2Title": "PostgreSQL + Redis Veri Katmanı:",
+      "Ortak müfredat konularına göre eşleşme, süreli sorular, anlık skor takibi ve düello jokerleri.",
+    "eduduel.f2Title": "7 Farklı Solo Mini Oyun:",
     "eduduel.f2Desc":
-      "Müfredat konuları, kupalar, haftalık ligler, görevler ve klanlar için PostgreSQL şemaları; hızlı eşleşme ve aktif maç durumu için Redis.",
-    "eduduel.f3Title": "Oyunlaştırılmış Öğrenme ve Analitik:",
+      "Adam Asmaca, Kelime Tahmin, Kart Eşleştirme, Eğitici Sudoku, Harf Avı, Doğru-Yanlış Yıldırım ve Çengel Bulmaca ile tek başına pratik.",
+    "eduduel.f3Title": "EduPass, Ligler ve Klanlar:",
     "eduduel.f3Desc":
-      "Konu bazlı eşleşme, solo mini oyunlar, günlük görevler, rozetler, uygulama içi market ve maç sonu doğruluk/hız analizleri.",
-    "eduduel.f4Title": "Web Yönetim Paneli:",
+      "Sezonluk ödül yolu (EduPass), haftalık rekabetçi ligler, konu bazlı kupalar, günlük görevler, arkadaşlıklar ve klan savaşları.",
+    "eduduel.f4Title": "Performans İstatistikleri:",
     "eduduel.f4Desc":
-      "Müfredat soru havuzları, kullanıcı raporları ve içerik moderasyonu için Flutter tabanlı rol kısıtlamalı web paneli.",
-    "eduduel.adminBadge": "Flutter Web Yönetim Paneli",
-    "eduduel.adminDesc":
-      "16.000+ müfredat sorusu, mini oyun içerikleri ve kullanıcı raporlarını yönetmek için operasyonel genel bakış.",
+      "Galibiyet oranı, doğruluk yüzdesi, ortalama yanıt süresi, en güçlü konular ve tekrar önerileriyle detaylı gelişim takibi.",
     "dy.tag": "Bağımsız Proje",
     "dy.date": "10/2026 – Devam Ediyor",
-    "dy.tagline": "Etkinlik Yoklama ve Yönetim Uygulaması",
+    "dy.tagline": "Etkinlik ve Topluluk Yoklama Yönetim Uygulaması",
     "dy.summary":
-      "Topluluklar ve etkinlik düzenleyiciler için geliştirilmiş çapraz platform yoklama uygulaması — QR giriş/çıkış takibi, rol tabanlı yetkilendirme, özelleştirilebilir formlar, cihaz içi imza kâğıdı OCR ve çevrimdışı senkronizasyonu birleştirir.",
-    "dy.f1Title": "Rol Tabanlı Erişim ve Bulut Güvenliği:",
+      "Dijital Yoklama; topluluklar, kulüpler ve etkinlik düzenleyiciler için geliştirilmiş, katılımcı listesi yönetimini, giriş/çıkış yoklamasını, etkinlik formlarını ve raporlamayı tek yerde toplayan bir yoklama uygulamasıdır.",
+    "dy.f1Title": "Topluluklar ve Roller:",
     "dy.f1Desc":
-      "Firebase Authentication ile kurucu, yönetici, yoklama sorumlusu ve katılımcı rollerini ayıran özel Firestore güvenlik kuralları.",
-    "dy.f2Title": "QR ile Yoklama ve Özelleştirilebilir Formlar:",
+      "Etkinlikleri topluluklar altında düzenleme; kurucu, yönetici, yoklama sorumlusu ve katılımcı rolleriyle net yetki yönetimi.",
+    "dy.f2Title": "QR ile Yoklama ve İmza Kâğıdı Tarama:",
     "dy.f2Desc":
-      "Giriş/çıkış takibi için kişisel ve etkinlik QR kodları, gerekçeli düzeltme işlem geçmişi ve özelleştirilebilir katılımcı formları.",
-    "dy.f3Title": "Cihaz İçi OCR ve Çevrimdışı Senkronizasyon:",
+      "Kişisel veya etkinlik QR kodu okutma, elle yoklama işaretleme ve fotoğrafları cihaz dışına çıkarmadan imza kâğıdı tarama.",
+    "dy.f3Title": "Özelleştirilebilir Etkinlik Formları:",
     "dy.f3Desc":
-      "Fotoğrafları sunucuya yüklemeden cihaz içi imza kâğıdı OCR taraması, görevli doğrulaması, şifreli yerel önbellek ve WorkManager arka plan kuyruğu.",
-    "dy.f4Title": "10 Dil Desteği ve Veri Raporlama:",
+      "Kısa/uzun yanıt, çoktan seçmeli, onay kutusu ve açılır liste sorularıyla katılımcılardan hızlı geri bildirim toplama.",
+    "dy.f4Title": "Çevrimdışı Çalışma, İstatistik ve 10 Dil:",
     "dy.f4Desc":
-      "10 dilde yerelleştirme, katılım istatistikleri ve otomatik sütun eşlemeli çoklu format katılımcı içe/dışa aktarma akışları.",
-    "exp.eyebrow": "Geçmiş",
-    "exp.title": "Deneyim ve Eğitim",
-    "exp.workBadge": "Staj",
-    "exp.workDate": "06/2026 – 08/2026 · İzmir",
-    "exp.workRole": "Mobile Developer Stajyeri",
-    "exp.w1":
-      "Flutter kullanarak temiz durum yönetimi, duyarlı UI/UX akışları ve gerçek zamanlı istemci-sunucu iletişimi odaklı çapraz platform mobil özellikler geliştirdim.",
-    "exp.w2":
-      "Kıdemli geliştiriciler ve mentorlarla mimari kararlar, kod kalitesi, hata ayıklama ve sprint tabanlı özellik teslimatı süreçlerinde iş birliği yaptım.",
-    "exp.w3":
-      "Ürün gereksinimlerini yapılandırılmış ve sürdürülebilir kullanıcı akışlarına dönüştürüp teknik ilerlemeyi paydaşlara sundum.",
-    "exp.eduBadge": "Üniversite",
-    "exp.eduDate": "Beklenen Mezuniyet: Haziran 2027",
-    "exp.eduDegree": "Bilgisayar Mühendisliği (Lisans)",
-    "exp.eduOrg": "İzmir Bakırçay Üniversitesi",
-    "exp.gpaLabel": "GANO",
-    "exp.eduNote":
-      "Nesne yönelimli programlama, veri yapıları, algoritmalar, veri tabanı yönetim sistemleri ve yazılım mimarisi alanlarında güçlü temel.",
-    "skills.eyebrow": "Teknoloji Yığını",
-    "skills.title": "Teknik Yetkinlikler",
-    "skills.cat1": "Programlama Dilleri",
-    "skills.cat2": "Backend ve Veri Tabanları",
-    "skills.cat3": "Frontend ve Çapraz Platform",
-    "skills.cat4": "Araçlar ve Ortamlar",
-    "contact.eyebrow": "İletişime Geç",
-    "contact.title": "Bağlantı Kuralım",
+      "Zayıf internet koşullarında dahi kesintisiz yoklama alma, katılım istatistikleri, rapor dışa aktarma ve 10 dil desteği.",
+    "contact.eyebrow": "İletişim",
+    "contact.title": "İletişime Geçin",
     "contact.desc":
-      "Yazılım mühendisliği stajları, yarı zamanlı geliştirici rolleri ve mühendislik iş birlikleri için iletişime geçebilirsiniz.",
+      "Yazılım stajları, iş birlikleri veya projelerim hakkında her türlü soru için bana ulaşabilirsiniz.",
     "footer.location": "İzmir, Türkiye",
   },
 };
@@ -180,24 +116,38 @@ const galleries = {
     index: 0,
     slides: [
       {
+        src: { en: "assets/eduduel/home.png", tr: "assets/eduduel/home.png" },
+        caption: {
+          en: "Home — Quick duel start, EduPass progress & league access",
+          tr: "Ana Menü — Hızlı düello başlatma, EduPass ilerlemesi ve lig erişimi",
+        },
+      },
+      {
         src: { en: "assets/eduduel/duel.png", tr: "assets/eduduel/duel.png" },
         caption: {
-          en: "Live 1v1 Duel — Real-time SignalR scoring & timed questions",
-          tr: "Canlı 1'e 1 Düello — Gerçek zamanlı SignalR skor ve süreli sorular",
+          en: "Live 1v1 Duel — Timed questions, instant score & 50/50 joker",
+          tr: "Canlı 1'e 1 Düello — Süreli sorular, anlık skor ve 50/50 jokeri",
+        },
+      },
+      {
+        src: { en: "assets/eduduel/solo.png", tr: "assets/eduduel/solo.png" },
+        caption: {
+          en: "Solo Mini Games — 7 interactive study games tailored to your topics",
+          tr: "Solo Oyunlar — Seçili konulara özel 7 etkileşimli çalışma oyunu",
+        },
+      },
+      {
+        src: { en: "assets/eduduel/edupass.png", tr: "assets/eduduel/edupass.png" },
+        caption: {
+          en: "EduPass — Seasonal progression track and unlockable rewards",
+          tr: "EduPass — Sezonluk kademe ilerlemesi ve açılabilir ödüller",
         },
       },
       {
         src: { en: "assets/eduduel/stats.png", tr: "assets/eduduel/stats.png" },
         caption: {
           en: "Performance Analytics — Win rate, accuracy & strongest topics",
-          tr: "Performans İstatistikleri — Galibiyet oranı, doğruluk ve en güçlü konular",
-        },
-      },
-      {
-        src: { en: "assets/eduduel/market.png", tr: "assets/eduduel/market.png" },
-        caption: {
-          en: "Clan War & Energy Store — Team competition & in-game economy",
-          tr: "Klan Savaşı ve Enerji Marketi — Takım rekabeti ve oyun ekonomisi",
+          tr: "Düello İstatistikleri — Galibiyet oranı, doğruluk ve en güçlü konular",
         },
       },
     ],
@@ -211,8 +161,8 @@ const galleries = {
           tr: "assets/dijital-yoklama/tr/events.png",
         },
         caption: {
-          en: "Events — Active, upcoming, and completed event overview",
-          tr: "Etkinlikler — Aktif, yaklaşan ve tamamlanan etkinlik görünümü",
+          en: "Home / Events — Active, upcoming, and completed events",
+          tr: "Ana Menü / Etkinlikler — Aktif, yaklaşan ve tamamlanan etkinlikler",
         },
       },
       {
@@ -221,8 +171,18 @@ const galleries = {
           tr: "assets/dijital-yoklama/tr/attendance.png",
         },
         caption: {
-          en: "Attendance — QR check-in, manual status & on-device paper OCR",
-          tr: "Yoklama — QR tarama, elle durum işaretleme ve cihaz içi imza OCR",
+          en: "Attendance — Participant list, quick status marking & QR tools",
+          tr: "Yoklama — Katılımcı listesi, hızlı durum işaretleme ve QR araçları",
+        },
+      },
+      {
+        src: {
+          en: "assets/dijital-yoklama/scanner.png",
+          tr: "assets/dijital-yoklama/scanner.png",
+        },
+        caption: {
+          en: "QR Scanner — Fast entry/exit check-in with camera controls",
+          tr: "QR Kod Tarama — Kamera kontrolleriyle hızlı giriş/çıkış yoklaması",
         },
       },
       {
@@ -231,8 +191,8 @@ const galleries = {
           tr: "assets/dijital-yoklama/tr/communities.png",
         },
         caption: {
-          en: "Communities — Role-based access & membership management",
-          tr: "Topluluklar — Rol tabanlı erişim ve üyelik yönetimi",
+          en: "Communities — Group management and role-based access",
+          tr: "Topluluklar — Grup yönetimi ve rol tabanlı erişim",
         },
       },
       {
@@ -243,6 +203,26 @@ const galleries = {
         caption: {
           en: "Event Forms — Customizable participant response forms",
           tr: "Etkinlik Formları — Özelleştirilebilir katılımcı yanıt formları",
+        },
+      },
+      {
+        src: {
+          en: "assets/dijital-yoklama/insights.png",
+          tr: "assets/dijital-yoklama/insights.png",
+        },
+        caption: {
+          en: "Attendance Insights — Participation rates & event summaries",
+          tr: "Katılım İstatistikleri — Katılım oranları ve etkinlik özetleri",
+        },
+      },
+      {
+        src: {
+          en: "assets/dijital-yoklama/profile.png",
+          tr: "assets/dijital-yoklama/profile.png",
+        },
+        caption: {
+          en: "Profile & Personal QR — Unique user ID and personal QR code",
+          tr: "Profil ve Kişisel QR — Benzersiz kullanıcı kimliği ve kişisel QR kodu",
         },
       },
     ],
@@ -348,10 +328,7 @@ function closeLightbox() {
 document.addEventListener("click", (e) => {
   const img = e.target.closest("img.zoomable");
   if (img) {
-    const cap =
-      img.dataset.lightboxCaption ||
-      (currentLang === "tr" ? img.dataset.captionTr : img.dataset.captionEn) ||
-      img.alt;
+    const cap = img.dataset.lightboxCaption || img.alt;
     openLightbox(img.src, cap);
   }
 });
