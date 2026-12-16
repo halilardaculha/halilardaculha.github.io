@@ -14,6 +14,7 @@ const i18n = {
     "projects.title": "My Applications",
     "projects.desc":
       "Browse real screens and core features of each application. Click any screenshot to view it full-size.",
+    "projects.closedBeta": "In Development · Google Play Closed Beta",
     "eduduel.tag": "Independent Project",
     "eduduel.date": "12/2025 – Present",
     "eduduel.tagline": "Real-Time Knowledge Duel & Gamified Learning App",
@@ -79,6 +80,7 @@ const i18n = {
     "projects.title": "Uygulamalarım",
     "projects.desc":
       "Her uygulamanın gerçek ekran görüntülerini ve öne çıkan özelliklerini inceleyebilirsiniz. Büyütmek için herhangi bir görsele tıklayın.",
+    "projects.closedBeta": "Geliştirme Aşamasında · Google Play Kapalı Beta",
     "eduduel.tag": "Bağımsız Proje",
     "eduduel.date": "12/2025 – Devam Ediyor",
     "eduduel.tagline": "Gerçek Zamanlı Bilgi Yarışması ve Oyunlaştırılmış Öğrenme Uygulaması",
