@@ -136,38 +136,38 @@ const galleries = {
     index: 0,
     slides: [
       {
-        src: { en: "assets/eduduel/home.png", tr: "assets/eduduel/home.png" },
+        src: "assets/eduduel/home.jpg",
         caption: {
-          en: "1. Home — Quick duel start, EduPass progress & league access",
-          tr: "1. Ana Menü — Hızlı düello başlatma, EduPass ilerlemesi ve lig erişimi",
+          en: "1. Arena (Home) — Daily quests, EduPass progress & quick duel start",
+          tr: "1. Ana Menü (Arena) — Günün görevleri, EduPass ve hızlı düello başlatma",
         },
       },
       {
-        src: { en: "assets/eduduel/duel.png", tr: "assets/eduduel/duel.png" },
+        src: "assets/eduduel/edupet.jpg",
         caption: {
-          en: "2. Live 1v1 Duel — Timed questions, instant score & 50/50 joker",
-          tr: "2. Canlı 1'e 1 Düello — Süreli sorular, anlık skor ve 50/50 jokeri",
+          en: "2. EduPet — Interactive study companion, expeditions & card battles",
+          tr: "2. EduPet — Etkileşimli çalışma arkadaşı, keşifler ve kart oyunu",
         },
       },
       {
-        src: { en: "assets/eduduel/solo.png", tr: "assets/eduduel/solo.png" },
+        src: "assets/eduduel/clan.jpg",
         caption: {
-          en: "3. Solo Mini Games — 7 interactive study games tailored to your topics",
-          tr: "3. Solo Oyunlar — Seçili konulara özel 7 etkileşimli çalışma oyunu",
+          en: "3. Clans — Team chat, question sharing, clan missions & wars",
+          tr: "3. Klan — Klan sohbeti, soru paylaşımı, görevler ve klan savaşı",
         },
       },
       {
-        src: { en: "assets/eduduel/edupass.png", tr: "assets/eduduel/edupass.png" },
+        src: "assets/eduduel/leaderboard.jpg",
         caption: {
-          en: "4. EduPass — Seasonal progression track and unlockable rewards",
-          tr: "4. EduPass — Sezonluk kademe ilerlemesi ve açılabilir ödüller",
+          en: "4. Leaderboard — Grade & subject rankings and trophy podium",
+          tr: "4. Sıralama — Sınıf ve ders bazlı liderlik tablosu ve podyum",
         },
       },
       {
-        src: { en: "assets/eduduel/stats.png", tr: "assets/eduduel/stats.png" },
+        src: "assets/eduduel/market.jpg",
         caption: {
-          en: "5. Performance Analytics — Win rate, accuracy & strongest topics",
-          tr: "5. Düello İstatistikleri — Galibiyet oranı, doğruluk ve en güçlü konular",
+          en: "5. Market — Profile frames, mascots, EduPet costumes & study rooms",
+          tr: "5. Market — Çerçeveler, maskotlar, EduPet kostümleri ve çalışma odaları",
         },
       },
     ],
@@ -176,73 +176,38 @@ const galleries = {
     index: 0,
     slides: [
       {
-        src: {
-          en: "assets/dijital-yoklama/en/events.png",
-          tr: "assets/dijital-yoklama/tr/events.png",
-        },
+        src: "assets/dijital-yoklama/home.jpg",
         caption: {
-          en: "1. Home / Events — Active, upcoming, and completed events",
-          tr: "1. Ana Menü / Etkinlikler — Aktif, yaklaşan ve tamamlanan etkinlikler",
+          en: "1. Home — Quick QR event check-in & shortcuts to all modules",
+          tr: "1. Ana Menü — Hızlı QR ile katılım ve tüm modüllere tek dokunuş erişim",
         },
       },
       {
-        src: {
-          en: "assets/dijital-yoklama/en/communities.png",
-          tr: "assets/dijital-yoklama/tr/communities.png",
-        },
+        src: "assets/dijital-yoklama/events.jpg",
         caption: {
-          en: "2. Communities — Group management and role-based access",
-          tr: "2. Topluluklar — Grup yönetimi ve rol tabanlı erişim",
+          en: "2. Events — Search, filter, take attendance, and create new events",
+          tr: "2. Etkinlikler — Etkinlik arama, filtreleme, yoklama alma ve oluşturma",
         },
       },
       {
-        src: {
-          en: "assets/dijital-yoklama/en/attendance.png",
-          tr: "assets/dijital-yoklama/tr/attendance.png",
-        },
+        src: "assets/dijital-yoklama/communities.jpg",
         caption: {
-          en: "3. Attendance — Participant list, quick status marking & QR tools",
-          tr: "3. Yoklama — Katılımcı listesi, hızlı durum işaretleme ve QR araçları",
+          en: "3. Communities — Manage groups, discovery, and permanent join codes",
+          tr: "3. Topluluklar — Topluluk yönetimi, keşfet ve kalıcı topluluk kodları",
         },
       },
       {
-        src: {
-          en: "assets/dijital-yoklama/scanner.png",
-          tr: "assets/dijital-yoklama/scanner.png",
-        },
+        src: "assets/dijital-yoklama/records.jpg",
         caption: {
-          en: "4. QR Scanner — Fast entry/exit check-in with camera controls",
-          tr: "4. QR Kod Tarama — Kamera kontrolleriyle hızlı giriş/çıkış yoklaması",
+          en: "4. Activity Records — Filterable audit log and report downloads",
+          tr: "4. İşlem Kayıtları — Filtrelenebilir işlem geçmişi ve kayıt indirme",
         },
       },
       {
-        src: {
-          en: "assets/dijital-yoklama/en/forms.png",
-          tr: "assets/dijital-yoklama/tr/forms.png",
-        },
+        src: "assets/dijital-yoklama/profile.jpg",
         caption: {
-          en: "5. Event Forms — Customizable participant response forms",
-          tr: "5. Etkinlik Formları — Özelleştirilebilir katılımcı yanıt formları",
-        },
-      },
-      {
-        src: {
-          en: "assets/dijital-yoklama/insights.png",
-          tr: "assets/dijital-yoklama/insights.png",
-        },
-        caption: {
-          en: "6. Attendance Insights — Participation rates & event summaries",
-          tr: "6. Katılım İstatistikleri — Katılım oranları ve etkinlik özetleri",
-        },
-      },
-      {
-        src: {
-          en: "assets/dijital-yoklama/profile.png",
-          tr: "assets/dijital-yoklama/profile.png",
-        },
-        caption: {
-          en: "7. Profile & Personal QR — Unique user ID and personal QR code",
-          tr: "7. Profil ve Kişisel QR — Benzersiz kullanıcı kimliği ve kişisel QR kodu",
+          en: "5. Account & QR — Unique user ID, personal QR code & attendance history",
+          tr: "5. Hesabım ve QR — Benzersiz kullanıcı kimliği, kişisel QR ve yoklama geçmişi",
         },
       },
     ],
@@ -258,7 +223,7 @@ function renderGallery(key) {
   const capEl = document.getElementById(`${key}-caption`);
   const thumbsEl = document.getElementById(`${key}-thumbs`);
 
-  imgEl.src = slide.src[currentLang];
+  imgEl.src = slide.src;
   imgEl.alt = slide.caption[currentLang];
   imgEl.dataset.lightboxCaption = slide.caption[currentLang];
   capEl.textContent = slide.caption[currentLang];
@@ -270,7 +235,7 @@ function renderGallery(key) {
     btn.className = `thumb-btn${idx === g.index ? " active" : ""}`;
     btn.setAttribute("aria-label", s.caption[currentLang]);
     const thumbImg = document.createElement("img");
-    thumbImg.src = s.src[currentLang];
+    thumbImg.src = s.src;
     thumbImg.alt = s.caption[currentLang];
     btn.appendChild(thumbImg);
     btn.addEventListener("click", () => {
