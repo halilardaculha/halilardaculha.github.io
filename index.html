@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Halil Arda Çulha — Software Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Halil Arda Çulha — Computer Engineering student building full-stack, real-time, and cross-platform software products including EduDuel and Dijital Yoklama." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">HAÇ</span>
+        <span class="brand-name">Halil Arda Çulha</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="tr">TR</button>
+        </div>
+        <a id="nav-cv-link" href="assets/cv/Halil_Arda_Culha_CV.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-primary" data-i18n="nav.cv">View CV</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-badge">
+          <span class="status-dot"></span>
+          <span data-i18n="hero.badge">Computer Engineering Student · İzmir, Turkey</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span data-i18n="hero.greeting">Hi, I'm</span> <span class="gradient-text">Halil Arda Çulha</span>
+        </h1>
+
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
+          I design and build reliable end-to-end software products — from real-time backend APIs and scalable database architectures to cross-platform client applications.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">Explore Projects</a>
+          <a id="hero-cv-link" href="assets/cv/Halil_Arda_Culha_CV.pdf" target="_blank" rel="noopener" class="btn btn-secondary" data-i18n="hero.ctaCv">Download CV (PDF)</a>
+          <a href="https://github.com/halilardaculha" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/halil-arda-%C3%A7ulha/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn ↗</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-card">
+            <span class="metric-value">2</span>
+            <span class="metric-label" data-i18n="hero.metric1">Independent Full-Stack Products</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">3.08 / 4.00</span>
+            <span class="metric-label" data-i18n="hero.metric2">Computer Engineering GPA</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">NISO</span>
+            <span class="metric-label" data-i18n="hero.metric3">Mobile Developer Intern (2026)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Showcase -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="projects.eyebrow">Featured Work</span>
+          <h2 class="section-title" data-i18n="projects.title">Independent Software Projects</h2>
+          <p class="section-desc" data-i18n="projects.desc">
+            Real screenshots, system architectures, and engineering highlights from the products I am independently building. Click any screenshot to inspect it full-size.
+          </p>
+        </div>
+
+        <!-- PROJECT 1: EDUDUEL -->
+        <article class="project-card">
+          <div class="project-top">
+            <div>
+              <div class="project-meta-row">
+                <span class="pill pill-accent" data-i18n="eduduel.tag">Independent Project</span>
+                <span class="project-date" data-i18n="eduduel.date">12/2025 – Present</span>
+              </div>
+              <h3 class="project-title">EduDuel</h3>
+              <p class="project-tagline" data-i18n="eduduel.tagline">Real-Time Quiz &amp; Competition Platform</p>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <!-- Left: Info & Architecture -->
+            <div class="project-info">
+              <p class="project-summary" data-i18n="eduduel.summary">
+                A competitive educational platform where students match on shared curriculum topics for live 1v1 knowledge duels, climb weekly leagues, complete daily quests, join clan wars, and review post-match performance analytics.
+              </p>
+
+              <!-- Architecture Strip -->
+              <div class="arch-box">
+                <div class="arch-label" data-i18n="projects.archLabel">System Architecture</div>
+                <div class="arch-flow">
+                  <span class="arch-node">Flutter Client &amp; Web Admin</span>
+                  <span class="arch-arrow">⇄</span>
+                  <span class="arch-node">ASP.NET Core API &amp; SignalR</span>
+                  <span class="arch-arrow">⇄</span>
+                  <span class="arch-node">PostgreSQL + Redis (Docker)</span>
+                </div>
+              </div>
+
+              <ul class="feature-list">
+                <li>
+                  <strong data-i18n="eduduel.f1Title">Real-Time Server-Authoritative Backend:</strong>
+                  <span data-i18n="eduduel.f1Desc">ASP.NET Core REST API with JWT authentication and SignalR hubs powering live 1v1 duels, clan wars, and social events.</span>
+                </li>
+                <li>
+                  <strong data-i18n="eduduel.f2Title">PostgreSQL + Redis Data Layer:</strong>
+                  <span data-i18n="eduduel.f2Desc">Relational schemas for curriculum topics, trophies, weekly leagues, quests, and clans, paired with Redis for low-latency matchmaking and active match state.</span>
+                </li>
+                <li>
+                  <strong data-i18n="eduduel.f3Title">Gamified Learning &amp; Analytics:</strong>
+                  <span data-i18n="eduduel.f3Desc">Topic-based matchmaking, solo mini-games, daily quests, badges, in-game market, and post-match accuracy &amp; speed analytics.</span>
+                </li>
+                <li>
+                  <strong data-i18n="eduduel.f4Title">Web Admin Panel:</strong>
+                  <span data-i18n="eduduel.f4Desc">Role-restricted web dashboard in Flutter for managing curriculum question pools, user reports, and content moderation.</span>
+                </li>
+              </ul>
+
+              <div class="tech-pills">
+                <span>Flutter</span>
+                <span>Dart</span>
+                <span>ASP.NET Core</span>
+                <span>C#</span>
+                <span>PostgreSQL</span>
+                <span>Redis</span>
+                <span>SignalR</span>
+                <span>Docker</span>
+                <span>JWT</span>
+              </div>
+            </div>
+
+            <!-- Right: Interactive Gallery -->
+            <div class="project-gallery" data-gallery="eduduel">
+              <div class="phone-stage">
+                <button type="button" class="stage-nav prev" aria-label="Previous screenshot">‹</button>
+                <div class="phone-frame" id="eduduel-frame">
+                  <img id="eduduel-main-img" src="assets/eduduel/duel.png" alt="EduDuel Live 1v1 Duel" class="zoomable" />
+                </div>
+                <button type="button" class="stage-nav next" aria-label="Next screenshot">›</button>
+              </div>
+              <div class="stage-caption" id="eduduel-caption">Live 1v1 Duel — Real-time SignalR scoring &amp; timed questions</div>
+              <div class="thumb-strip" id="eduduel-thumbs"></div>
+            </div>
+          </div>
+
+          <!-- Wide Admin Panel Showcase -->
+          <div class="admin-showcase">
+            <div class="admin-showcase-header">
+              <span class="admin-badge" data-i18n="eduduel.adminBadge">Flutter Web Admin Panel</span>
+              <span class="admin-desc" data-i18n="eduduel.adminDesc">Operational overview for managing 16,000+ curriculum questions, mini-game content, and user reports.</span>
+            </div>
+            <div class="browser-frame">
+              <div class="browser-dots"><span></span><span></span><span></span></div>
+              <img src="assets/eduduel/admin.png" alt="EduDuel Admin Panel" class="zoomable" data-caption-en="EduDuel Web Admin Panel — Content & Question Pool Overview" data-caption-tr="EduDuel Web Yönetim Paneli — İçerik ve Soru Havuzu Genel Bakışı" />
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 2: DIJITAL YOKLAMA -->
+        <article class="project-card">
+          <div class="project-top">
+            <div>
+              <div class="project-meta-row">
+                <span class="pill pill-accent" data-i18n="dy.tag">Independent Project</span>
+                <span class="project-date" data-i18n="dy.date">10/2026 – Present</span>
+              </div>
+              <h3 class="project-title">Dijital Yoklama</h3>
+              <p class="project-tagline" data-i18n="dy.tagline">Cross-Platform Event Attendance &amp; Management App</p>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <!-- Left: Info & Architecture -->
+            <div class="project-info">
+              <p class="project-summary" data-i18n="dy.summary">
+                A cross-platform event and community attendance tracking application built for organizations and event organizers — combining QR check-in/check-out, role-based access control, customizable forms, on-device paper OCR, and offline-first sync.
+              </p>
+
+              <!-- Architecture Strip -->
+              <div class="arch-box">
+                <div class="arch-label" data-i18n="projects.archLabel">System Architecture</div>
+                <div class="arch-flow">
+                  <span class="arch-node">Flutter App (Encrypted Cache &amp; OCR)</span>
+                  <span class="arch-arrow">⇄</span>
+                  <span class="arch-node">WorkManager Sync Queue</span>
+                  <span class="arch-arrow">⇄</span>
+                  <span class="arch-node">Firebase &amp; Security Rules</span>
+                </div>
+              </div>
+
+              <ul class="feature-list">
+                <li>
+                  <strong data-i18n="dy.f1Title">Role-Based Access &amp; Cloud Security:</strong>
+                  <span data-i18n="dy.f1Desc">Firebase Authentication with granular community and event permissions (founders, admins, attendance takers, participants) enforced by custom Firestore Security Rules.</span>
+                </li>
+                <li>
+                  <strong data-i18n="dy.f2Title">QR Check-In &amp; Customizable Forms:</strong>
+                  <span data-i18n="dy.f2Desc">Personal and event QR codes for entry/exit tracking, detailed audit logs with correction reasons, and customizable participant forms.</span>
+                </li>
+                <li>
+                  <strong data-i18n="dy.f3Title">Privacy-First On-Device OCR &amp; Offline Sync:</strong>
+                  <span data-i18n="dy.f3Desc">On-device paper sign-in sheet OCR with staff verification (photos never leave the device) plus an encrypted local cache and WorkManager background sync queue.</span>
+                </li>
+                <li>
+                  <strong data-i18n="dy.f4Title">10-Language Localization &amp; Reporting:</strong>
+                  <span data-i18n="dy.f4Desc">Full 10-language UI localization, attendance analytics, and multi-format participant list import and report export workflows with automatic column mapping.</span>
+                </li>
+              </ul>
+
+              <div class="tech-pills">
+                <span>Flutter</span>
+                <span>Dart</span>
+                <span>Firebase</span>
+                <span>WorkManager</span>
+                <span>Node.js</span>
+              </div>
+            </div>
+
+            <!-- Right: Interactive Gallery (Swaps EN / TR screenshots automatically!) -->
+            <div class="project-gallery" data-gallery="dy">
+              <div class="phone-stage">
+                <button type="button" class="stage-nav prev" aria-label="Previous screenshot">‹</button>
+                <div class="phone-frame">
+                  <img id="dy-main-img" src="assets/dijital-yoklama/en/events.png" alt="Dijital Yoklama Events" class="zoomable" />
+                </div>
+                <button type="button" class="stage-nav next" aria-label="Next screenshot">›</button>
+              </div>
+              <div class="stage-caption" id="dy-caption">Events — Active, upcoming, and completed event overview</div>
+              <div class="thumb-strip" id="dy-thumbs"></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="exp.eyebrow">Background</span>
+          <h2 class="section-title" data-i18n="exp.title">Experience &amp; Education</h2>
+        </div>
+
+        <div class="timeline-grid">
+          <div class="info-card">
+            <div class="info-card-top">
+              <span class="pill" data-i18n="exp.workBadge">Internship</span>
+              <span class="info-date" data-i18n="exp.workDate">06/2026 – 08/2026 · İzmir</span>
+            </div>
+            <h3 data-i18n="exp.workRole">Mobile Developer Intern</h3>
+            <p class="info-org">NISO Yazılım Teknolojileri A.Ş.</p>
+            <ul class="compact-list">
+              <li data-i18n="exp.w1">Developed cross-platform mobile features using Flutter, focusing on clean state management, responsive UI/UX flows, and real-time client-server communication.</li>
+              <li data-i18n="exp.w2">Collaborated with senior developers and mentors on architectural decisions, code quality, debugging, and iterative sprint-style feature delivery.</li>
+              <li data-i18n="exp.w3">Translated product requirements into structured, maintainable user workflows and presented technical progress to stakeholders.</li>
+            </ul>
+          </div>
+
+          <div class="info-card">
+            <div class="info-card-top">
+              <span class="pill" data-i18n="exp.eduBadge">University</span>
+              <span class="info-date" data-i18n="exp.eduDate">Expected Graduation: June 2027</span>
+            </div>
+            <h3 data-i18n="exp.eduDegree">B.Sc. in Computer Engineering</h3>
+            <p class="info-org" data-i18n="exp.eduOrg">İzmir Bakırçay University</p>
+            <div class="gpa-box">
+              <span data-i18n="exp.gpaLabel">GPA</span>
+              <strong>3.08 / 4.00</strong>
+            </div>
+            <p class="edu-note" data-i18n="exp.eduNote">
+              Strong foundation in object-oriented programming, data structures, algorithms, database management systems, and software architecture.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="skills.eyebrow">Toolkit</span>
+          <h2 class="section-title" data-i18n="skills.title">Technical Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3 data-i18n="skills.cat1">Programming Languages</h3>
+            <div class="tech-pills">
+              <span>C#</span>
+              <span>Dart</span>
+              <span>Python</span>
+              <span>SQL</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3 data-i18n="skills.cat2">Backend &amp; Databases</h3>
+            <div class="tech-pills">
+              <span>ASP.NET Core</span>
+              <span>SignalR</span>
+              <span>REST APIs</span>
+              <span>PostgreSQL</span>
+              <span>Redis</span>
+              <span>Firebase</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3 data-i18n="skills.cat3">Frontend &amp; Cross-Platform</h3>
+            <div class="tech-pills">
+              <span>Flutter</span>
+              <span>Unity (2D)</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3 data-i18n="skills.cat4">Tools &amp; Environments</h3>
+            <div class="tech-pills">
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>Docker</span>
+              <span>VS Code</span>
+              <span>pgAdmin4</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-box">
+        <span class="section-eyebrow" data-i18n="contact.eyebrow">Get In Touch</span>
+        <h2 class="section-title" data-i18n="contact.title">Let's Connect</h2>
+        <p class="contact-desc" data-i18n="contact.desc">
+          Open to software engineering internships, part-time developer roles, and interesting engineering collaborations.
+        </p>
+        <div class="contact-actions">
+          <a href="mailto:halilardailetisim@gmail.com" class="btn btn-primary">halilardailetisim@gmail.com</a>
+          <a href="https://www.linkedin.com/in/halil-arda-%C3%A7ulha/" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn</a>
+          <a href="https://github.com/halilardaculha" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+          <a href="assets/cv/Halil_Arda_Culha_CV.pdf" target="_blank" rel="noopener" class="btn btn-ghost">CV (EN)</a>
+          <a href="assets/cv/Halil_Arda_Culha_CV_TR.pdf" target="_blank" rel="noopener" class="btn btn-ghost">CV (TR)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Halil Arda Çulha</span>
+      <span data-i18n="footer.location">İzmir, Turkey</span>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Lightbox Modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">×</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
