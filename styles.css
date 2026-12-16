@@ -496,7 +496,7 @@ img {
 
 .phone-frame {
   width: 268px;
-  aspect-ratio: 9 / 19.5;
+  aspect-ratio: 9 / 19.2;
   background: #080b12;
   border: 6px solid #1e293b;
   border-radius: 32px;
@@ -508,13 +508,15 @@ img {
 }
 
 .phone-frame-light {
+  width: 296px;
+  aspect-ratio: 9 / 16.3;
   background: #f8fafc;
 }
 
 .phone-frame img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
   cursor: zoom-in;
   transition: transform 0.2s ease;
 }
